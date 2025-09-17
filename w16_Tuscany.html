@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+    <head>
+        <meta charset="UTF-8"/>
+        <title>A Taste of Tuscany</title>
+        <link type="text/css" rel="stylesheet" href="w16_Tuscany.css" />
+        <script> 
+            function action() {
+            if (document.getElementById('specials').style.display === 'none') {
+            const variable = document.getElementById('specials');   
+            variable.style.display = 'block'
+            }
+            else {
+            const variable = document.getElementById('specials');
+            variable.style.display = 'none'
+            }
+            }
+        </script>
+    </head>
+    <body>
+        <article>
+            <h1><b>A Taste of Tuscany</b></h1>
+            <h3>Italian Resturant</h3>
+            <h5>234 Arezzo Avenue <br /> Sherwood Park</h5>
+            <img src="https://t3.ftcdn.net/jpg/16/15/41/06/360_F_1615410604_qLhq7U6wVBFbQCQ9eOwFryrAcyo09Avw.jpg" alt="a taste of tuscany" height="50%" width="50%">
+            <p>welcome to a taste of tuscany, we provide </p>
+            <br />
+            <ul>
+                <li>A Fine italian Dining Expierience </li>
+                <li><a href="w14_specials.html">Daily Specials</a></li>
+                <li>Licensed establishment</li>
+                <li>A Banquet Room</li>
+                <li>Open Daily Until 11pm</li>
+                <li>Eat in, Take out, And delivery</li>
+                <li>Call 780-555-1234 For Reservations</li>
+            </ul>
+        </article>
+         
+        <br />
+        <div class="dropdown">
+            <h3 onclick="action()" ><b>Click To See Todays Special</b></h3>
+        </div>
+
+        <article class="specials" id="specials">
+        <h1><i>Today's Special</i></h1>
+        <h3>Valigette (Beef Rolls) <br /> $12.95</h3>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMFark_Z6Ycnf3Q-xCohdIPcSiICsiyJ2Y-w&s" alt="Valigette">
+        <p>Includes any two of:</p>
+        <ol>
+            <li><i>Pasta e Fagioli</i></li>
+            <li><i>Raviloi Nudi</i></li>
+            <li><i>Fettunta</i></li>
+            <li><i>Crostini con Salsiccia</i></li>
+            <li><i>Ribollita</i></li>
+        </ol>
+
+        </article>
+    </body>
+</html>
